@@ -6,3 +6,4 @@
 - 2023-10-05: style landing page
 - 2023-10-09: clean up unused imports
 - 2023-10-09: update README with setup instructions
+- 2023-10-09: improve error handling in deploy script
