@@ -4,3 +4,4 @@
 - 2023-10-02: add .env.example
 - 2023-10-04: refactor contract for gas efficiency
 - 2023-10-05: style landing page
+- 2023-10-09: clean up unused imports
