@@ -8,3 +8,4 @@
 - 2023-10-09: update README with setup instructions
 - 2023-10-09: improve error handling in deploy script
 - 2023-10-11: add opensea metadata fields
+- 2023-10-15: fix nonce handling in mint
