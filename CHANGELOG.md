@@ -10,3 +10,4 @@
 - 2023-10-11: add opensea metadata fields
 - 2023-10-15: fix nonce handling in mint
 - 2023-10-15: add initial project scaffold
+- 2023-10-16: add pinata upload helper
