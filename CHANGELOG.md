@@ -12,3 +12,4 @@
 - 2023-10-15: add initial project scaffold
 - 2023-10-16: add pinata upload helper
 - 2023-10-18: fix nonce handling in mint
+- 2023-10-18: refactor contract for gas efficiency
