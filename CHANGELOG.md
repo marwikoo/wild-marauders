@@ -13,3 +13,4 @@
 - 2023-10-16: add pinata upload helper
 - 2023-10-18: fix nonce handling in mint
 - 2023-10-18: refactor contract for gas efficiency
+- 2023-10-19: update contract compiler
