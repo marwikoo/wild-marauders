@@ -14,3 +14,4 @@
 - 2023-10-18: fix nonce handling in mint
 - 2023-10-18: refactor contract for gas efficiency
 - 2023-10-19: update contract compiler
+- 2023-10-20: add .env.example
