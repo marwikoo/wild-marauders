@@ -15,3 +15,4 @@
 - 2023-10-18: refactor contract for gas efficiency
 - 2023-10-19: update contract compiler
 - 2023-10-20: add .env.example
+- 2023-10-25: wire up wallet connect
