@@ -17,3 +17,4 @@
 - 2023-10-20: add .env.example
 - 2023-10-25: wire up wallet connect
 - 2023-10-25: add frontend skeleton
+- 2023-10-27: refactor contract for gas efficiency
