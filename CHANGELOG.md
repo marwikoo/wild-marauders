@@ -21,3 +21,4 @@
 - 2023-10-27: refactor contract for gas efficiency
 - 2023-10-27: add whitelist merkle verification
 - 2023-10-28: add pinata upload helper
+- 2023-10-28: fix royalty calculation
