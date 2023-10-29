@@ -25,3 +25,4 @@
 - 2023-10-28: bump dependency versions
 - 2023-10-29: tweak gas limits in config
 - 2023-10-29: tweak gas limits in config
+- 2023-10-29: configure hardhat network
