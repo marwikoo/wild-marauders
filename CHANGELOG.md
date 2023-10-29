@@ -23,3 +23,4 @@
 - 2023-10-28: add pinata upload helper
 - 2023-10-28: fix royalty calculation
 - 2023-10-28: bump dependency versions
+- 2023-10-29: tweak gas limits in config
