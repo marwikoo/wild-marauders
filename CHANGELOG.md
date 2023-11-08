@@ -27,3 +27,4 @@
 - 2023-10-29: tweak gas limits in config
 - 2023-10-29: configure hardhat network
 - 2023-11-07: add batch mint support
+- 2023-11-08: configure hardhat network
