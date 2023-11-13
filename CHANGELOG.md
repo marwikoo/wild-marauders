@@ -29,3 +29,4 @@
 - 2023-11-07: add batch mint support
 - 2023-11-08: configure hardhat network
 - 2023-11-10: bump dependency versions
+- 2023-11-13: add batch mint support
