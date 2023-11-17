@@ -31,3 +31,4 @@
 - 2023-11-10: bump dependency versions
 - 2023-11-13: add batch mint support
 - 2023-11-13: update README with setup instructions
+- 2023-11-17: reduce contract size
