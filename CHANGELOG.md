@@ -33,3 +33,4 @@
 - 2023-11-13: update README with setup instructions
 - 2023-11-17: reduce contract size
 - 2023-12-11: fix royalty calculation
+- 2023-12-11: fix royalty calculation
