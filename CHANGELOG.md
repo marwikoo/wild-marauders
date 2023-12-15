@@ -36,3 +36,4 @@
 - 2023-12-11: fix royalty calculation
 - 2023-12-11: update license headers
 - 2023-12-14: add .env.example
+- 2023-12-15: add frontend skeleton
