@@ -38,3 +38,4 @@
 - 2023-12-14: add .env.example
 - 2023-12-15: add frontend skeleton
 - 2023-12-15: configure hardhat network
+- 2023-12-17: update license headers
