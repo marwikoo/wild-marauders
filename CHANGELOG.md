@@ -41,3 +41,4 @@
 - 2023-12-17: update license headers
 - 2023-12-26: update README with setup instructions
 - 2023-12-26: wire up wallet connect
+- 2023-12-26: add .env.example
