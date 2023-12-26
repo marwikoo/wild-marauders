@@ -39,3 +39,4 @@
 - 2023-12-15: add frontend skeleton
 - 2023-12-15: configure hardhat network
 - 2023-12-17: update license headers
+- 2023-12-26: update README with setup instructions
