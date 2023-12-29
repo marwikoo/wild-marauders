@@ -43,3 +43,4 @@
 - 2023-12-26: wire up wallet connect
 - 2023-12-26: add .env.example
 - 2023-12-27: add tests for the allowlist
+- 2023-12-29: update README with setup instructions
