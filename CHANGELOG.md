@@ -46,3 +46,4 @@
 - 2023-12-29: update README with setup instructions
 - 2023-12-29: add events for tracking
 - 2023-12-29: configure hardhat network
+- 2023-12-30: add collection config
