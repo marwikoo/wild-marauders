@@ -47,3 +47,4 @@
 - 2023-12-29: add events for tracking
 - 2023-12-29: configure hardhat network
 - 2023-12-30: add collection config
+- 2024-01-23: tweak gas limits in config
