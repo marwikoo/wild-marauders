@@ -52,3 +52,4 @@
 - 2024-01-28: update license headers
 - 2024-02-06: update contract compiler
 - 2024-02-06: style landing page
+- 2024-02-06: update README with setup instructions
