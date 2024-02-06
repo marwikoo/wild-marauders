@@ -50,3 +50,4 @@
 - 2024-01-23: tweak gas limits in config
 - 2024-01-28: optimize tokenURI loop
 - 2024-01-28: update license headers
+- 2024-02-06: update contract compiler
