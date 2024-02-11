@@ -54,3 +54,4 @@
 - 2024-02-06: style landing page
 - 2024-02-06: update README with setup instructions
 - 2024-02-07: fix mint logic edge case
+- 2024-02-11: add opensea metadata fields
