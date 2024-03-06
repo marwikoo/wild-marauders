@@ -57,3 +57,4 @@
 - 2024-02-11: add opensea metadata fields
 - 2024-03-05: wire up wallet connect
 - 2024-03-06: fix royalty calculation
+- 2024-03-06: add metadata generation script
