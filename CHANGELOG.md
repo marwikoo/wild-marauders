@@ -59,3 +59,4 @@
 - 2024-03-06: fix royalty calculation
 - 2024-03-06: add metadata generation script
 - 2024-03-09: add security notes
+- 2024-03-10: optimize tokenURI loop
